@@ -7,6 +7,7 @@
 5. Describe directory mapping
 6. Login to the remove host and show how the volume is mounted
     - Install `joe`
+        - `apt-get update` `apt-get install joe`
     - Adjust `settings.php`
 7. Install custom module
 
