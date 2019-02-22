@@ -10,6 +10,8 @@
         - `apt-get update` `apt-get install joe`
     - Adjust `settings.php`
 7. Install custom module
+8. Disable cache for development 
+    - https://www.chapterthree.com/blog/how-to-turn-off-drupal-8-caching
 
 ### Bonus
 #### Docker commands 
