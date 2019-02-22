@@ -3,6 +3,7 @@
 3. Clone the repo
 4. Start Docker containers
 5. Complete the installation
+    - http://localhost:8080/core/install.php
 5. Describe directory mapping
 6. Login to the remove host and show how the volume is mounted
 
