@@ -6,6 +6,7 @@
     - http://localhost:8080/core/install.php
 5. Describe directory mapping
 6. Login to the remove host and show how the volume is mounted
+7. Install custom module
 
 ### Bonus
 #### Docker commands 
